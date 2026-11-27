@@ -18,7 +18,8 @@ import {
   Building2,
   MapPin,
   Shield,
-  Briefcase
+  Briefcase,
+  ExternalLink
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -97,7 +98,7 @@ export const StudentProfilePage: React.FC = () => {
 
       await userService.updateProfile(updatePayload);
       updateUser(updatePayload);
-      setSuccessMsg('Cập nhật hồ sơ thành công!');
+      setSuccessMsg('Cập nhật hồ sơ & CV thành công!');
       setTimeout(() => setSuccessMsg(''), 4000);
     } catch (err: any) {
       setErrorMsg(err?.response?.data?.message || 'Có lỗi xảy ra khi cập nhật hồ sơ');
@@ -109,13 +110,13 @@ export const StudentProfilePage: React.FC = () => {
   const getPageTitle = () => {
     if (user?.role === 'ROLE_ADMIN') return 'Hồ sơ Quản trị viên';
     if (user?.role === 'ROLE_EMPLOYER') return 'Hồ sơ Nhà tuyển dụng / Doanh nghiệp';
-    return 'Hồ sơ sinh viên';
+    return 'Hồ sơ & CV Sinh viên';
   };
 
   const getPageSubtitle = () => {
     if (user?.role === 'ROLE_ADMIN') return 'Quản lý thông tin quản trị viên và giám sát vận hành nền tảng FreelanceHub.';
     if (user?.role === 'ROLE_EMPLOYER') return 'Cập nhật thông tin công ty, địa chỉ trụ sở và người đại diện tuyển dụng.';
-    return 'Quản lý thông tin cá nhân, học vấn và xem đánh giá từ nhà tuyển dụng.';
+    return 'Quản lý thông tin cá nhân, hồ sơ năng lực, liên kết CV và xem đánh giá từ nhà tuyển dụng.';
   };
 
   const inputStyle: React.CSSProperties = {
@@ -206,7 +207,7 @@ export const StudentProfilePage: React.FC = () => {
             ) : user?.role === 'ROLE_ADMIN' ? (
               <><Shield size={22} color="#ef4444" /> Thông tin ban quản trị</>
             ) : (
-              <><UserIcon size={22} color="var(--primary)" /> Thông tin cá nhân</>
+              <><UserIcon size={22} color="var(--primary)" /> Thông tin cá nhân & CV</>
             )}
           </h2>
 
@@ -386,9 +387,29 @@ export const StudentProfilePage: React.FC = () => {
                   />
                   <FileText size={16} color="var(--text-muted)" style={{ position: 'absolute', left: '0.85rem', top: '50%', transform: 'translateY(-50%)' }} />
                 </div>
-                <small style={{ color: 'var(--text-muted)', fontSize: '0.78rem', marginTop: '0.25rem', display: 'block' }}>
-                  CV này sẽ được tự động điền khi bạn nộp đơn ứng tuyển các việc làm.
-                </small>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '0.35rem' }}>
+                  <small style={{ color: 'var(--text-muted)', fontSize: '0.78rem' }}>
+                    CV này sẽ được tự động điền khi bạn nộp đơn ứng tuyển các việc làm.
+                  </small>
+                  {cvUrl && (
+                    <a
+                      href={cvUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '0.25rem',
+                        fontSize: '0.8rem',
+                        color: 'var(--primary)',
+                        fontWeight: 600,
+                        textDecoration: 'none'
+                      }}
+                    >
+                      <ExternalLink size={13} /> Xem CV đã lưu
+                    </a>
+                  )}
+                </div>
               </div>
             )}
 
@@ -406,7 +427,7 @@ export const StudentProfilePage: React.FC = () => {
                 fontWeight: 700
               }}
             >
-              <Save size={18} /> {saving ? 'Đang lưu...' : 'Lưu thông tin hồ sơ'}
+              <Save size={18} /> {saving ? 'Đang lưu...' : 'Lưu thông tin hồ sơ & CV'}
             </button>
           </form>
         </div>
@@ -588,3 +609,4 @@ export const StudentProfilePage: React.FC = () => {
 };
 
 export const ProfilePage = StudentProfilePage;
+export default StudentProfilePage;

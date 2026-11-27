@@ -2,7 +2,7 @@
 ## TRIỂN KHAI 11 TÍNH NĂNG MODERN WEB, BẢO MẬT WEBAUTHN / CSP VÀ TỐI ƯU CORE WEB VITALS
 
 - **Mã commit liên quan:** `718562f`
-- **Người thực hiện:** Nguyễn Bá Anh Khôi (Team Lead & Fullstack)
+- **Người thực hiện:** Nguyễn Bá Anh Khôi (Developer & Cloud Infrastructure)
 - **Học phần:** Chuyên đề tốt nghiệp 2 (CDTN2) — Nhóm 8
 - **Ngày thực hiện:** 13/11/2026
 - **Trạng thái:** ✅ Đã hoàn thành 100% & Vượt qua toàn bộ kiểm thử tự động

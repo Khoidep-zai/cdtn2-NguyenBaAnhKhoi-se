@@ -54,7 +54,7 @@
 
 * **Test 05: Chặn Sinh viên đăng tin việc làm (`POST /jobs`)**
   * **Mục tiêu:** Kiểm tra phân quyền nghiệp vụ đăng bài.
-  * **Input:** Dùng Token của Sinh viên Tấn Tài (`ROLE_STUDENT`) gửi request tạo Job.
+  * **Input:** Dùng Token của Sinh viên Công Tài (`ROLE_STUDENT`) gửi request tạo Job.
   * **Output:** HTTP Code `403 Forbidden`.
   * **Kết luận:** Chỉ tài khoản `ROLE_EMPLOYER` mới được phép đăng bài.
 
@@ -103,7 +103,7 @@
 
 * **Test 11: Chặn hủy đơn ứng tuyển của sinh viên khác (`PATCH /applications/{applicationId}/cancel`)**
   * **Mục tiêu:** Bảo mật dữ liệu cá nhân giữa các sinh viên.
-  * **Input:** Dùng Token Sinh viên Anh Khôi cố tình gửi request hủy đơn ID = 3 của Sinh viên Tấn Tài.
+  * **Input:** Dùng Token Sinh viên Anh Khôi cố tình gửi request hủy đơn ID = 3 của Sinh viên Công Tài.
   * **Output:** HTTP Code `400 Bad Request`. Response: `"Bạn không thể hủy đơn ứng tuyển của người khác!"`.
 
 ---

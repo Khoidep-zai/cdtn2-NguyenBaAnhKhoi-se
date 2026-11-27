@@ -2,9 +2,9 @@
 
 > **Học phần:** Chuyên đề Tốt nghiệp 2 (CDTN2 — HK1 2026–2027)**Khoa:** Công nghệ Thông tin — Trường Đại học Văn Lang**Mã lớp học phần:** `261_71ITGR40303_04` | **Nhóm:** Nhóm 8**Thành viên nhóm:**
 >
-> - **Nguyễn Bá Anh Khôi** — `2374802010247` (Developer & Cloud Infrastructure)
+> - **Phạm Công Tài** — `2374802010445` (Leader — Frontend Developer & Scrum Master)
 > - **Phan Văn Hoàng Long** — `2374802010283` (Backend Developer & Product Owner)
-> - **Phạm Công Tài** — `2374802010445` (Frontend Developer & Scrum Master)
+> - **Nguyễn Bá Anh Khôi** — `2374802010247` (Developer & Cloud Infrastructure)
 >
 > **Giảng viên hướng dẫn:** ThS. Nguyễn Văn Trung
 > **Kho lưu trữ GitHub:** [https://github.com/Khoidep-zai/cdtn2-NguyenBaAnhKhoi-se](https://github.com/Khoidep-zai/cdtn2-NguyenBaAnhKhoi-se)
@@ -180,8 +180,10 @@ Hệ thống tích hợp 11 hạng mục công nghệ tiên tiến nhất của 
                                           ▼
                ┌────────────────────────────────────────────────────────┐
                │          CƠ SỞ DỮ LIỆU POSTGRESQL 16                   │
-               │  - Chuẩn hóa 3NF: users, jobs, applications, reviews,  │
-               │    reports, user_passkey_credentials, password_tokens  │
+               │  - Chuẩn hóa 3NF: roles, users, categories, jobs,      │
+               │    applications, reviews, notifications, reports,      │
+               │    job_shifts, student_profiles, work_histories,       │
+               │    user_passkey_credentials, password_tokens           │
                │  - 13 Chỉ mục hiệu năng cao (B-Tree Indexes)           │
                │  - Bộ dữ liệu mẫu: 1.470+ việc làm sinh viên chuẩn     │
                └────────────────────────────────────────────────────────┘
@@ -257,7 +259,7 @@ npm run test:frontend
 
 ### Kết quả nghiệm thu thực tế:
 
-* **Backend:** **75/75 tests PASS** (0 failures, 0 errors, 0 skipped, thời gian ~45s).
+* **Backend:** **93 `@Test` cases trên 20 bộ kiểm thử JUnit 5 & Mockito** (tổng hợp nghiệm thu `QA_AUDIT_REPORT.md` đạt **115/115 test cases PASS**: 75 unit/integration tests đợt audit + 20 API lọc lịch + 20 API vòng đời nghiệp vụ, kèm 18 tests mở rộng sau merge `main` & `Test`).
   - Bao gồm:
     - `EmailServiceTest` (10 tests gửi mail OTP, Đậu/Rớt, Đủ slot)
     - `ApplicationAcceptedEmailListenerTest` (2 tests)
@@ -302,19 +304,18 @@ npm run test:frontend
 
 ## 📋 7. Thông Tin Đồ Án & Phân Công Trách Nhiệm
 
-* **Nguyễn Bá Anh Khôi (Developer & Cloud Infrastructure):**
-  - Thiết kế kiến trúc hệ thống, Spring Security 6 với JWT & Passkey WebAuthn (FIDO2).
-  - Cấu hình Docker Compose, Multi-stage Dockerfile và Zero-CORS Nginx Reverse Proxy.
-  - Thiết lập hạ tầng đám mây: Render Web Service, Neon Serverless PostgreSQL và Netlify Edge CDN.
-  - Tối ưu hóa hiệu năng Core Web Vitals (LCP, INP, CSS Anchor Positioning, `<dialog>` Modals).
+* **Phạm Công Tài (Leader — Frontend Developer & Scrum Master):**
+  - Leader nhóm, điều phối quy trình Agile/Scrum, tổ chức họp Sprint và tổng hợp hồ sơ nghiệm thu.
+  - Thiết kế giao diện React Vite SPA (Home, Hot Jobs, 16 Ngành nghề, JobBrowse/Lọc ca làm, Hồ sơ sinh viên 12 khu vực, Dark/Light Mode, Song ngữ VI/EN).
+  - Phối hợp phát triển tính năng gửi email thông báo tự động, xác nhận hoàn thành công việc 2 chiều và xử lý việc làm hết hạn.
 * **Phan Văn Hoàng Long (Backend Developer & Product Owner):**
-  - Xây dựng các DTOs, Bean Validation, xử lý ngoại lệ tập trung `GlobalExceptionHandler`.
-  - Thiết kế quy tắc phân quyền RBAC và xây dựng bộ kiểm thử tự động tầng Service/Controller.
-  - Quản lý Product Backlog và tài liệu báo cáo nghiệm thu kiểm thử.
-* **Phạm Công Tài (Frontend Developer & Scrum Master):**
-  - Thiết kế giao diện React Vite SPA, hệ thống Dark/Light Mode và Song ngữ VI/EN.
-  - Xây dựng tính năng tự động gửi email thông báo trạng thái ứng tuyển (Accepted, Rejected, Filled).
-  - Tối ưu hóa trải nghiệm người dùng trong tìm kiếm, phân trang và xử lý việc làm hết hạn.
+  - Product Owner: định hướng yêu cầu sản phẩm, quản lý Product Backlog (14 User Stories / 48 SP) và tiêu chí nghiệm thu.
+  - Thiết kế CSDL quan hệ chuẩn 3NF, xây dựng RESTful API Spring Boot 3, DTOs, Bean Validation, `GlobalExceptionHandler` và phân quyền RBAC.
+  - Xây dựng và thực thi bộ kiểm thử tự động Backend & API.
+* **Nguyễn Bá Anh Khôi (Developer & Cloud Infrastructure):**
+  - Phân tích nghiệp vụ 5W1H & SRS; phát triển xác thực Spring Security 6 (JWT, Passkey WebAuthn FIDO2) và hệ sinh thái email OTP.
+  - Cấu hình Docker Compose, Multi-stage Dockerfile và Zero-CORS Nginx Reverse Proxy.
+  - Thiết lập hạ tầng đám mây: Render Web Service, Neon Serverless PostgreSQL và Netlify Edge CDN; tối ưu Core Web Vitals.
 
 ---
 

@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `ddf53a95418ebf0f4d45f21892f65a4b4bea6668`
 * **Người thực hiện:** Phạm Công Tài (`Pham Cong Tai` - `phamcongtai743@gmail.com`)
-* **Vai trò:** Frontend Lead & Fullstack Developer
+* **Vai trò:** Leader — Frontend Developer & Scrum Master
 * **Thời gian commit:** 12/11/2026 16:22:33 +0700
 * **Commit Message:** `docs: add Pham Cong Tai CDTN2 work report`
 * **Phân hệ:** Project Documentation & Defense Deliverables
@@ -26,7 +26,7 @@
 
 ### Bố cục nội dung chính trong báo cáo:
 1. **Thông tin sinh viên & Đề tài:** Thông tin học phần, giảng viên hướng dẫn (ThS. Nguyễn Văn Trung), repository chính thức và nhánh làm việc `Test`.
-2. **Tổng quan vai trò & Phạm vi trách nhiệm:** Đảm nhiệm vị trí Frontend Lead & Fullstack Developer phụ trách UX/UI, module email thông báo, fix bug collation/deadline, và bảo mật biến môi trường.
+2. **Tổng quan vai trò & Phạm vi trách nhiệm:** Đảm nhiệm vị trí Leader — Frontend Developer & Scrum Master phụ trách UX/UI, module email thông báo, fix bug collation/deadline, và bảo mật biến môi trường.
 3. **Chi tiết các hạng mục đóng góp chính:**
    * Tích hợp tự động gửi email chúc mừng sinh viên khi Nhà tuyển dụng bấm "Nhận ứng viên".
    * Tối ưu hóa bộ lọc tìm kiếm tiếng Việt và khắc phục triệt để lỗi hết hạn sớm của tin tuyển dụng (`deadline bug`).

@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `1bb4bba911c7a98b69e4756c3ba6683b79da7010`
 * **Người thực hiện:** Phạm Công Tài (`Pham Cong Tai`)
-* **Vai trò:** Frontend Lead & Fullstack Developer
+* **Vai trò:** Leader — Frontend Developer & Scrum Master
 * **Thời gian commit:** 30/10/2026 23:36:10 +0700
 * **Commit Message:** `fix: improve job search filtering and deadline handling`
 * **Phân hệ:** Fullstack (Frontend UI, Backend Controller, JPA Repository & MySQL Config)

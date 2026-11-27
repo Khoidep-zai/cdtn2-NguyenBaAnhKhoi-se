@@ -7,7 +7,7 @@
 
 > **Tài liệu Báo cáo Kiểm thử Tổng thể Hệ thống RESTful API**  
 > **Dự án:** Chuyên đề Tốt nghiệp 2 — ĐH Văn Lang (K29 Track SE)  
-> **Đội ngũ phát triển (Nhóm 8):** Nguyễn Tấn Tài - Nguyễn Bá Anh Khôi - Phan Văn Hoàng Long  
+> **Đội ngũ phát triển (Nhóm 8):** Phạm Công Tài (Leader) - Phan Văn Hoàng Long - Nguyễn Bá Anh Khôi  
 > **Người thực hiện kiểm thử:** Phan Văn Hoàng Long  
 > **Mã Commit:** `f019e1723f5b706c4b2b2b1a9e88dc8cb0be5552`  
 > **Ngày thực hiện:** 02/11/2026 17:00:06 +0700  
@@ -55,7 +55,7 @@
   * **Đánh giá:** Spring Security Interceptor chặn thành công truy cập trái phép.
 
 * **Test 05: Chặn Sinh viên Tạo Bài đăng Tuyển dụng (`POST /jobs`)**
-  * **Header:** Token `ROLE_STUDENT` (Tấn Tài / Anh Khôi)
+  * **Header:** Token `ROLE_STUDENT` (Công Tài / Anh Khôi)
   * **Response:** HTTP `403 Forbidden`.
 
 ---

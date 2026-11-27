@@ -1,7 +1,7 @@
 # 🚀 TỐI ƯU HÓA TOÀN DIỆN HỆ THỐNG TRIỂN KHAI ĐÁM MÂY NETLIFY (ZERO-CORS REVERSE PROXY & NEON DATABASE)
 
 ## 📌 THÔNG TIN CHUNG
-- **Người thực hiện**: Nguyễn Bá Anh Khôi (Team Lead & DevOps)
+- **Người thực hiện**: Nguyễn Bá Anh Khôi (Developer & Cloud Infrastructure)
 - **Học phần**: Chuyên đề tốt nghiệp 2 (CDTN2) — Khoa CNTT — Trường Đại học Văn Lang
 - **Dự án**: Sàn Giao dịch Việc làm Part-time & Freelance cho Sinh viên (FreelanceHub)
 - **Phân hệ**: DevOps / Cloud Deployment / Architecture Optimization (FE - BE - DB)

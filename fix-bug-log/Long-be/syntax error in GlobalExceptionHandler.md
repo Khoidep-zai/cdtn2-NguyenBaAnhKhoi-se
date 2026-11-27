@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `8e0e99d4c3233d766305acc0f5601a6ec68ac4de`
 * **Người thực hiện:** Phan Văn Hoàng Long (`phanlong0706`)
-* **Vai trò:** Backend Developer & API Tester
+* **Vai trò:** Backend Developer & Product Owner
 * **Thời gian commit:** 30/10/2026 17:25:49 +0700
 * **Commit Message:** `fix: syntax error in GlobalExceptionHandler`
 * **Phân hệ:** Backend (Exception Handling & Logging Security)

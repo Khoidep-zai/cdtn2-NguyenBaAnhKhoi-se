@@ -81,7 +81,7 @@ Khi người dùng gửi prompt, đối chiếu nhanh bảng dưới đây để
 | Rà soát khớp nối 3 file trước khi code, loại bỏ mâu thuẫn | `/speckit-analyze` | Báo cáo kiểm định chéo (Cross-Artifact Report) |
 | Thực thi viết code tuần tự từng task, kiểm thử và nghiệm thu DoD | `/speckit-implement` | Viết code, chạy test, cập nhật checkbox `[x]` |
 
-### 3.2 Backend (BE) & QA/QC — Trách nhiệm: Phan Văn Hoàng Long
+### 3.2 Backend (BE) & Product Owner — Trách nhiệm: Phan Văn Hoàng Long
 | Ý định / Từ khóa trong Prompt | Skill điều hướng chính | File mã nguồn / Tài liệu liên quan |
 |---|---|---|
 | Viết Controller, Service, DTO, validate dữ liệu, xử lý lỗi API | `.agent/BE/spring-boot-best-practices` | `backend/src/main/java/com/nhom8/freelance/...` |
@@ -91,7 +91,7 @@ Khi người dùng gửi prompt, đối chiếu nhanh bảng dưới đây để
 | Tối ưu PostgreSQL / schema / connection | `.agent/BE/supabase-postgres-best-practices` | `application-postgres.yml`, `database/` |
 | Lỗi runtime, kết nối DB thất bại, ngoại lệ chưa bắt | `.agent/BE/debugging-and-error-recovery` | `exceptions/GlobalExceptionHandler.java` |
 
-### 3.3 Frontend (FE) & Tech Lead — Trách nhiệm: Phạm Công Tài
+### 3.3 Frontend (FE), Scrum Master & Leader — Trách nhiệm: Phạm Công Tài
 | Ý định / Từ khóa trong Prompt | Skill điều hướng chính | File mã nguồn / Tài liệu liên quan |
 |---|---|---|
 | Song ngữ VI/EN, đa ngôn ngữ, dịch văn bản, Theme Sáng/Tối | `.agent/FE/react-i18n-theming` | `frontend/src/context/LanguageContext.tsx`, `ThemeContext.tsx`, `styles/variables.css` |
@@ -125,7 +125,7 @@ Khi người dùng gửi prompt, đối chiếu nhanh bảng dưới đây để
 | Review bảo mật theo diff commit/PR | `.agent/QC/differential-review` | Git diff |
 | Mô hình đe dọa, ma trận quyền hạn Client/App/DB | `.agent/QC/security-threat-model` | `.agent/_shared/references/security-checklist.md` |
 
-### 3.7 Phân tích nghiệp vụ & DevOps (BA & DevOps) — Trách nhiệm: Nguyễn Bá Anh Khôi
+### 3.7 Developer & Cloud Infrastructure (BA & DevOps) — Trách nhiệm: Nguyễn Bá Anh Khôi
 | Ý định / Từ khóa trong Prompt | Skill điều hướng chính | File tài liệu |
 |---|---|---|
 | Cập nhật SRS, làm rõ nghiệp vụ (luật hủy đơn, đánh giá sao) | `.agent/BA/spec-driven-development` / `interview-me` | `docs/srs.md` |

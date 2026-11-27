@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `092f5b2f21f441b08f62fcbfa1de8e6389cb691d` & `09ab9b12fddd7561890069e90e5886bdab9694fd`
 * **Người thực hiện:** Nguyễn Bá Anh Khôi (`Khôi` - `nguyenkhoidk2005@gmail.com`)
-* **Vai trò:** Team Lead & Fullstack Architect
+* **Vai trò:** Developer & Cloud Infrastructure
 * **Thời gian commit:** 03/11/2026 02:16:14 & 02:20:38 +0700
 * **Commit Message:** 
   * `fix(ui): eye-care light theme palette, fluid responsive typography and balanced title wrapping`

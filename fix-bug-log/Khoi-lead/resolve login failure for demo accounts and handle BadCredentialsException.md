@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `7ed44ed66c9109fbae3568951b4f27ec06a0cc5e`
 * **Người thực hiện:** Nguyễn Bá Anh Khôi (`Khôi` - `nguyenkhoidk2005@gmail.com`)
-* **Vai trò:** Team Lead & Fullstack Architect
+* **Vai trò:** Developer & Cloud Infrastructure
 * **Thời gian commit:** 03/11/2026 01:03:59 +0700
 * **Commit Message:** `fix(auth): resolve login failure for demo accounts and handle BadCredentialsException`
 * **Phân hệ:** Backend (Spring Security 6 / Authentication / Global Exception Handling / Database Seeds)

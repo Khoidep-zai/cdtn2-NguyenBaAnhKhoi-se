@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `46ab012a3b39c3bc7100aa3afc13d3bc884ab51b`
 * **Người thực hiện:** Phan Văn Hoàng Long (`phanlong0706`)
-* **Vai trò:** Backend Developer & API Tester
+* **Vai trò:** Backend Developer & Product Owner
 * **Thời gian commit:** 30/10/2026 17:07:14 +0700
 * **Commit Message:** `feat: add ApplicationRequest DTO`
 * **Phân hệ:** Backend (Data Transfer Object / Request Validation)

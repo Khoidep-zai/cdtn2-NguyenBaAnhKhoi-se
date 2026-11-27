@@ -9,7 +9,7 @@
 * **Mã số sinh viên (MSSV):** 2374802010445
 * **Lớp học phần:** 261_71ITGR40303_04
 * **Nhóm thực hiện:** Nhóm 8
-* **Vai trò trong nhóm:** Frontend Lead & Fullstack Developer
+* **Vai trò trong nhóm:** Leader — Frontend Developer & Scrum Master
 * **Giảng viên hướng dẫn:** ThS. Nguyễn Văn Trung
 * **Tên đề tài:** Hệ thống Quản lý Freelance & Marketplace việc làm Part-time cho Sinh viên (**FreelanceHub**)
 * **Repository:** `https://github.com/Khoidep-zai/cdtn2-NguyenBaAnhKhoi-se.git`
@@ -53,7 +53,7 @@
 
 ## 1. TỔNG QUAN VAI TRÒ VÀ PHẠM VI TRÁCH NHIỆM
 
-Trong khuôn khổ học phần **Chuyên đề tốt nghiệp 2 (CDTN2)**, sinh viên **Phạm Công Tài** đảm nhiệm vai trò **Frontend Lead & Fullstack Developer**, phụ trách các mảng công việc:
+Trong khuôn khổ học phần **Chuyên đề tốt nghiệp 2 (CDTN2)**, sinh viên **Phạm Công Tài** đảm nhiệm vai trò **Leader — Frontend Developer & Scrum Master**, phụ trách các mảng công việc:
 1. **Kiến trúc giao diện & Tối ưu hóa trải nghiệm người dùng (UX/UI):** Thiết kế, tích hợp các luồng tìm kiếm tin tuyển dụng, phân trang, lọc đa tiêu chí tiếng Việt, giao diện xét duyệt hồ sơ ứng viên của Nhà tuyển dụng.
 2. **Tích hợp dịch vụ Backend & Nghiệp vụ chuyên sâu:** Xây dựng module gửi email tự động qua Gmail SMTP khi nhà tuyển dụng chấp thuận ứng viên, xử lý hạn nộp hồ sơ (`deadline`), xử lý collation cơ sở dữ liệu MySQL (`utf8mb4_unicode_ci`).
 3. **Bảo mật & Quản lý cấu hình:** Quản lý an toàn các biến môi trường cấu hình Gmail SMTP (không lưu credentials vào source code), đảm bảo mã nguồn tuân thủ các nguyên tắc bảo mật.

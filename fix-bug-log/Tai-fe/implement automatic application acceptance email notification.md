@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `9254a78fc1912b684b8b1931d0cac9cc2016875e`
 * **Người thực hiện:** Phạm Công Tài (`Pham Cong Tai` - `phamcongtai743@gmail.com`)
-* **Vai trò:** Frontend Lead & Fullstack Developer
+* **Vai trò:** Leader — Frontend Developer & Scrum Master
 * **Thời gian commit:** 12/11/2026 15:12:11 +0700
 * **Commit Message:** `feat: implement automatic application acceptance email notification`
 * **Phân hệ:** Backend (Notification / Email Service / Event-Driven Architecture)

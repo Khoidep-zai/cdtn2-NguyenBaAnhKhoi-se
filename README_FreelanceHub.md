@@ -79,7 +79,7 @@ Kiểm tra `VITE_API_BASE_URL` nếu API chạy ở địa chỉ khác. Giá tr�
 - QA/QC kiểm thử giao diện Frontend theo phân công.
 - Kiểm tra chức năng tìm kiếm và lọc việc làm.
 - Ghi nhận lỗi, phối hợp phân tích nguyên nhân và chỉnh sửa trong phạm vi được giao.
-- Tham gia vai trò Tech Lead trong việc tổng hợp tài liệu, ghi nhận lỗi hệ thống và hoàn thiện README.
+- Tham gia vai trò Leader — Frontend Developer & Scrum Master trong việc điều phối nhóm, tổng hợp tài liệu, ghi nhận lỗi hệ thống và hoàn thiện README.
 
 ### Kết quả kiểm tra tìm kiếm/lọc
 

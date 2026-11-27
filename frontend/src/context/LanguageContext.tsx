@@ -145,7 +145,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'footer.organization': 'Đơn vị chủ quản: Khoa Công nghệ Thông tin — Trường Đại học Văn Lang',
     'footer.address': 'Cơ sở chính: 69/68 Đặng Thùy Trâm, Phường 13, Quận Bình Thạnh, TP. Hồ Chí Minh',
     'footer.contact': 'Tổng đài hỗ trợ sinh viên: 1900 6868 • Email: support@freelancehub.vn',
-    'footer.team': 'Phát triển bởi Nhóm 8: Phạm Công Tài (PM), Nguyễn Bá Anh Khôi (BA), Phan Văn Hoàng Long (Tester)',
+    'footer.team': 'Phát triển bởi Nhóm 8: Phạm Công Tài (Leader — Frontend & Scrum Master), Phan Văn Hoàng Long (Backend & Product Owner), Nguyễn Bá Anh Khôi (Developer & Cloud Infrastructure)',
   },
   en: {
     // Navigation
@@ -289,7 +289,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'footer.organization': 'Governing Body: Faculty of Information Technology — Van Lang University',
     'footer.address': 'Main Campus: 69/68 Dang Thuy Tram, Ward 13, Binh Thanh Dist, Ho Chi Minh City',
     'footer.contact': 'Student Support Hotline: 1900 6868 • Email: support@freelancehub.vn',
-    'footer.team': 'Engineered by Team 8: Pham Cong Tai (PM), Nguyen Ba Anh Khoi (BA), Phan Van Hoang Long (QA/Tester)',
+    'footer.team': 'Engineered by Team 8: Pham Cong Tai (Leader — Frontend & Scrum Master), Phan Van Hoang Long (Backend & Product Owner), Nguyen Ba Anh Khoi (Developer & Cloud Infrastructure)',
   },
 };
 

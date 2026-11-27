@@ -1,7 +1,7 @@
 # 🐳 ÁP DỤNG CÔNG NGHỆ & PHƯƠNG PHÁP DOCKER TỐI ƯU TỪ CDTN1 SANG CDTN2
 
 ## 📌 THÔNG TIN CHUNG
-- **Người thực hiện**: Nguyễn Bá Anh Khôi (Team Lead / DevOps)
+- **Người thực hiện**: Nguyễn Bá Anh Khôi (Developer & Cloud Infrastructure)
 - **Học phần**: Chuyên đề tốt nghiệp 2 (CDTN2) — Khoa CNTT — Trường Đại học Văn Lang
 - **Dự án**: Sàn Giao dịch Việc làm Part-time & Freelance cho Sinh viên (FreelanceHub)
 - **Phân hệ**: Containerization / DevOps / Docker Multi-stage & Orchestration

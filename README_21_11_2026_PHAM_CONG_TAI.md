@@ -1,6 +1,6 @@
 # 🚀 FREELANCEHUB - BẢN CẬP NHẬT TÍNH NĂNG & DỮ LIỆU KIỂM THỬ (21/11/2026 PHẠM CÔNG TÀI)
 
-> **Người thực hiện:** Phạm Công Tài (Tech Lead & Frontend Engineer - Nhóm 8)  
+> **Người thực hiện:** Phạm Công Tài (Leader — Frontend Developer & Scrum Master - Nhóm 8)  
 > **Ngày cập nhật:** 21/11/2026  
 > **Nhánh Git triển khai:** `Test` (Repository: `cdtn2-NguyenBaAnhKhoi-se`)  
 > **Dự án:** Chuyên đề tốt nghiệp 2 — Khoa CNTT — Trường Đại học Văn Lang  

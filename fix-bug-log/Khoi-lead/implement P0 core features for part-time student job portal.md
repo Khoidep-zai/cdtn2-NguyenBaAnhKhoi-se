@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `eceaae8906b2a59de029d5de1012445fba3124e5`
 * **Người thực hiện:** Nguyễn Bá Anh Khôi (`Khôi` - `nguyenkhoidk2005@gmail.com`)
-* **Vai trò:** Team Lead & Fullstack Architect
+* **Vai trò:** Developer & Cloud Infrastructure
 * **Thời gian commit:** 06/11/2026 18:24:49 +0700
 * **Commit Message:** `feat: implement P0 core features for part-time student job portal`
 * **Phân hệ:** Fullstack (P0 Requirements: Moderation, Security, Scam Report, Shift Management & Admin Dashboard)

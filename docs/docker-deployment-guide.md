@@ -3,7 +3,7 @@
 > **Học phần:** Chuyên đề Tốt nghiệp 2 (CDTN2 — HK1 2026–2027)  
 > **Khoa:** Công nghệ Thông tin — Trường Đại học Văn Lang  
 > **Dự án:** Sàn Giao dịch Việc làm Sinh viên Freelance & Part-time (FreelanceHub)  
-> **Nhóm thực hiện:** Nhóm 8 (Nguyễn Bá Anh Khôi, Phan Văn Hoàng Long, Phạm Công Tài)  
+> **Nhóm thực hiện:** Nhóm 8 (Phạm Công Tài — Leader, Phan Văn Hoàng Long, Nguyễn Bá Anh Khôi)  
 > **Tiêu chuẩn áp dụng:** Kiến trúc Container hóa đa tầng theo chuẩn SE CDTN1 & CDTN2  
 
 ---

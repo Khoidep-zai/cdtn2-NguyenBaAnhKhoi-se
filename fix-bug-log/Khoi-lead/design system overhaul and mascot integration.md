@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `d2a304cad816f5c53140d7e63b65aeecae87ba22`
 * **Người thực hiện:** Nguyễn Bá Anh Khôi (`Khôi` - `nguyenkhoidk2005@gmail.com`)
-* **Vai trò:** Team Lead & Fullstack Architect
+* **Vai trò:** Developer & Cloud Infrastructure
 * **Thời gian commit:** 03/11/2026 01:57:51 +0700
 * **Commit Message:** `feat(ui): design system overhaul, mascot integration, responsive navbar and dark mode optimization`
 * **Phân hệ:** Frontend (UI/UX / Design System / Mascot Identity / Dark Mode / Responsive Navigation)

@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `981d50162d32f0b5fe380ab026056fd6e7ce606b`
 * **Người thực hiện:** Phạm Công Tài (`Pham Cong Tai`)
-* **Vai trò:** Frontend Lead & Fullstack Developer
+* **Vai trò:** Leader — Frontend Developer & Scrum Master
 * **Thời gian commit:** 30/10/2026 23:53:32 +0700
 * **Commit Message:** `docs: add FreelanceHub project documentation`
 * **Phân hệ:** Project Documentation & Architecture Guide

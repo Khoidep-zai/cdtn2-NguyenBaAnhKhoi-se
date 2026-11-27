@@ -3,7 +3,7 @@
 ## 📌 THÔNG TIN COMMIT
 * **Mã Commit:** `064a304986e453813b790384d591a7fb0de2ecde`
 * **Người thực hiện:** Phan Văn Hoàng Long (`phanlong0706`)
-* **Vai trò:** Backend Developer & API Tester
+* **Vai trò:** Backend Developer & Product Owner
 * **Thời gian commit:** 02/11/2026 16:40:49 +0700
 * **Commit Message:** `Update README.md`
 * **Phân hệ:** Project Documentation & Test Evidence

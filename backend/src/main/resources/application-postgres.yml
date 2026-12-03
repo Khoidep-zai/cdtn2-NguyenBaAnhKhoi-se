@@ -1,5 +1,5 @@
 server:
-  port: ${SERVER_PORT:8080}
+  port: ${PORT:${SERVER_PORT:8080}}
   servlet:
     context-path: /api/v1
 
@@ -7,8 +7,8 @@ spring:
   datasource:
     url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5433}/${DB_NAME:freelance_db}?sslmode=${DB_SSL_MODE:prefer}}
     driver-class-name: org.postgresql.Driver
-    username: ${DB_USER:postgres}
-    password: ${DB_PASSWORD:12345}
+    username: ${SPRING_DATASOURCE_USERNAME:${DB_USER:postgres}}
+    password: ${SPRING_DATASOURCE_PASSWORD:${DB_PASSWORD:12345}}
     hikari:
       pool-name: FreelanceHub-Postgres-Pool
       maximum-pool-size: ${HIKARI_MAX_POOL_SIZE:10}
@@ -27,13 +27,16 @@ spring:
       hibernate:
         dialect: org.hibernate.dialect.PostgreSQLDialect
         format_sql: true
+  h2:
+    console:
+      enabled: ${SPRING_H2_CONSOLE_ENABLED:false}
 
 app:
   jwt:
     secret: ${JWT_SECRET:9a7f8e3b2c1d0f5e4a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f}
     expiration-ms: ${JWT_EXPIRATION_MS:86400000}
   dev:
-    auto-start-frontend: true
+    auto-start-frontend: ${APP_DEV_AUTO_START_FRONTEND:true}
 
 logging:
   level:
